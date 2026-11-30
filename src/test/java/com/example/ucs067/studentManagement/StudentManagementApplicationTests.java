@@ -26,7 +26,6 @@ class StudentManagementApplicationTests {
 	@Autowired
 	private MockMvc mockMvc;
 
-
 	@Test
 	void contextLoads() {
 	}
